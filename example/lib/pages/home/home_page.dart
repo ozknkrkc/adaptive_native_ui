@@ -1,9 +1,9 @@
-import 'package:adaptive_platform_ui_example/service/router/router_service.dart';
-import 'package:adaptive_platform_ui_example/utils/global_variables.dart';
+import 'package:adaptive_native_ui_example/service/router/router_service.dart';
+import 'package:adaptive_native_ui_example/utils/global_variables.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -25,7 +25,7 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     return AdaptiveScaffold(
       appBar: AdaptiveAppBar(
-        title: "Adaptive Platform UI",
+        title: "Adaptive Native UI",
         useNativeToolbar: true,
         actions: [
           if (PlatformInfo.isIOS26OrHigher()) ...[
@@ -355,11 +355,10 @@ class _HomePageState extends State<HomePage> {
                 icon: PlatformInfo.isIOS
                     ? CupertinoIcons.search_circle_fill
                     : Icons.search,
-                title: 'Native Search Tab',
-                description:
-                    'EXPERIMENTAL: Native tab bar with search transformation',
-                routeName: RouterService.routes.nativeSearchTab,
-                isCritical: true,
+                title: 'Native Search Bar',
+                description: 'Embedded native UISearchBar with Flutter events',
+                routeName: RouterService.routes.nativeSearchBar,
+                isNew: true,
               ),
             ],
           ),
@@ -402,7 +401,7 @@ class _HomePageState extends State<HomePage> {
           ),
           const SizedBox(height: 12),
           const Text(
-            'Adaptive Platform UI',
+            'Adaptive Native UI',
             style: TextStyle(
               color: Colors.white,
               fontSize: 24,

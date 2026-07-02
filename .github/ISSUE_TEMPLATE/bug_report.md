@@ -1,6 +1,6 @@
 ---
 name: Bug Report
-about: Report a bug or issue with adaptive_platform_ui
+about: Report a bug or issue with adaptive_native_ui
 title: '[BUG] '
 labels: bug
 assignees: ''

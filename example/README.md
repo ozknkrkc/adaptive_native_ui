@@ -1,4 +1,4 @@
-# adaptive_platform_ui_example
+# adaptive_native_ui_example
 
 A new Flutter project.
 

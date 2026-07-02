@@ -5,7 +5,7 @@ body:
       value: |
         ## Show and Tell
 
-        Share what you've built with Adaptive Platform UI! We'd love to see your projects, experiments, and implementations.
+        Share what you've built with Adaptive Native UI! We'd love to see your projects, experiments, and implementations.
 
   - type: input
     id: project-name
@@ -29,7 +29,7 @@ body:
     id: widgets-used
     attributes:
       label: Adaptive Widgets Used
-      description: Which Adaptive Platform UI widgets did you use?
+      description: Which Adaptive Native UI widgets did you use?
       placeholder: |
         - AdaptiveScaffold
         - AdaptiveButton
@@ -53,7 +53,7 @@ body:
     attributes:
       label: Your Experience
       description: How was your experience using the package? Any challenges or wins?
-      placeholder: Building with adaptive_platform_ui was...
+      placeholder: Building with adaptive_native_ui was...
     validations:
       required: false
 

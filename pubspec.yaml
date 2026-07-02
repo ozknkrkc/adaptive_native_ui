@@ -1,7 +1,15 @@
-name: adaptive_platform_ui
+name: adaptive_native_ui
 description: "Adaptive platform-specific widgets for Flutter. Auto renders native iOS 26+ liquid glass designs, traditional Cupertino widgets for older iOS versions, Material Design for Android."
-version: 0.1.109
-homepage: https://github.com/berkaycatak/adaptive_platform_ui
+version: 1.0.0
+homepage: https://github.com/ozkankarakoc/adaptive_native_ui
+repository: https://github.com/ozkankarakoc/adaptive_native_ui
+issue_tracker: https://github.com/ozkankarakoc/adaptive_native_ui/issues
+topics:
+  - adaptive
+  - ios
+  - cupertino
+  - material
+  - liquid-glass
 screenshots:
   - description: "iOS 26+ liquid glass designs"
     path: img/liquid-glass-demo.png
@@ -17,7 +25,7 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -28,10 +36,10 @@ flutter:
   plugin:
     platforms:
       ios:
-        pluginClass: AdaptivePlatformUiPlugin
+        pluginClass: AdaptiveNativeUiPlugin
       android:
-        package: com.berkaycatak.adaptive_platform_ui
-        pluginClass: AdaptivePlatformUiPlugin
+        package: com.ozkankarakoc.adaptive_native_ui
+        pluginClass: AdaptiveNativeUiPlugin
 
   # To add assets to your package, add an assets section, like this:
   # assets:

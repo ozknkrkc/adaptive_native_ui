@@ -1,6 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 
 class SliderDemoPage extends StatefulWidget {
   const SliderDemoPage({super.key});

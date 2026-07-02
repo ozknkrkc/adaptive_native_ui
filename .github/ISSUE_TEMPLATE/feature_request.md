@@ -1,6 +1,6 @@
 ---
 name: Feature Request
-about: Suggest a new feature or improvement for adaptive_platform_ui
+about: Suggest a new feature or improvement for adaptive_native_ui
 title: '[FEATURE] '
 labels: enhancement
 assignees: ''

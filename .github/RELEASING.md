@@ -1,6 +1,6 @@
 # Release Process
 
-This document describes how to create a new release of Adaptive Platform UI.
+This document describes how to create a new release of Adaptive Native UI.
 
 ## Prerequisites
 
@@ -65,7 +65,7 @@ You can monitor the progress in the **Actions** tab on GitHub.
 
 After the workflow completes (usually 5-10 minutes):
 
-1. Go to the [Releases page](https://github.com/berkaycatak/adaptive_platform_ui/releases)
+1. Go to the [Releases page](https://github.com/ozkankarakoc/adaptive_native_ui/releases)
 2. Verify the new release is published
 3. Download and test the APK
 4. Check that release notes are correct
@@ -232,5 +232,5 @@ Before creating a release:
 ## Questions?
 
 If you have questions about the release process, please:
-- Open a [Discussion](https://github.com/berkaycatak/adaptive_platform_ui/discussions)
+- Open a [Discussion](https://github.com/ozkankarakoc/adaptive_native_ui/discussions)
 - Contact the maintainers

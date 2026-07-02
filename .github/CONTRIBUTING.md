@@ -1,6 +1,6 @@
-# Contributing to Adaptive Platform UI
+# Contributing to Adaptive Native UI
 
-Thank you for your interest in contributing to Adaptive Platform UI! This document provides guidelines and instructions for contributing.
+Thank you for your interest in contributing to Adaptive Native UI! This document provides guidelines and instructions for contributing.
 
 ## Code of Conduct
 
@@ -40,8 +40,8 @@ Please be respectful and constructive in all interactions. We're here to build g
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/adaptive_platform_ui.git
-cd adaptive_platform_ui
+git clone https://github.com/YOUR_USERNAME/adaptive_native_ui.git
+cd adaptive_native_ui
 
 # Install dependencies
 flutter pub get
@@ -365,10 +365,10 @@ If you're a maintainer creating a new release:
 
 ## Questions?
 
-- Open a [Discussion](https://github.com/berkaycatak/adaptive_platform_ui/discussions) for questions
+- Open a [Discussion](https://github.com/ozkankarakoc/adaptive_native_ui/discussions) for questions
 - Check existing issues and PRs for similar topics
 - Read the [README](../README.md) for documentation
 
 ## Thank You!
 
-Your contributions help make Adaptive Platform UI better for everyone. We appreciate your time and effort!
+Your contributions help make Adaptive Native UI better for everyone. We appreciate your time and effort!

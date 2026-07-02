@@ -1,6 +1,6 @@
-import 'package:adaptive_platform_ui_example/service/router/router_service.dart';
+import 'package:adaptive_native_ui_example/service/router/router_service.dart';
 import 'package:flutter/material.dart';
-import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 
 class NavigationPage2 extends StatelessWidget {
   const NavigationPage2({super.key});

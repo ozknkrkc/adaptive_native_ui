@@ -1,5 +1,5 @@
-name: adaptive_platform_ui_example
-description: Example app demonstrating adaptive_platform_ui package
+name: adaptive_native_ui_example
+description: Example app demonstrating adaptive_native_ui package
 version: 0.1.0
 publish_to: 'none'
 
@@ -9,21 +9,20 @@ environment:
 
 
 dependencies:
-  go_router: ^15.1.2
-  cupertino_icons: ^1.0.8
+  go_router: ^17.3.0
+  cupertino_icons: ^1.0.9
   intl: ^0.20.2
-  adaptive_platform_ui:
+  adaptive_native_ui:
     path: ../
   flutter:
     sdk: flutter
-  # cupertino: ^0.0.1
   flutter_localizations:
     sdk: flutter
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true

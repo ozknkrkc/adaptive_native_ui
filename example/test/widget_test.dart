@@ -7,7 +7,7 @@
 
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:adaptive_platform_ui_example/main.dart';
+import 'package:adaptive_native_ui_example/main.dart';
 
 void main() {
   testWidgets('App launches smoke test', (WidgetTester tester) async {
@@ -15,6 +15,6 @@ void main() {
     await tester.pumpWidget(const AdaptivePlatformUIDemo());
 
     // Verify that the app title is displayed
-    expect(find.text('Adaptive Platform UI'), findsWidgets);
+    expect(find.text('Adaptive Native UI'), findsWidgets);
   });
 }

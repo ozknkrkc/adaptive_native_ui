@@ -16,7 +16,7 @@
 /// ## Usage
 ///
 /// ```dart
-/// import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+/// import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 ///
 /// AdaptiveButton(
 ///   onPressed: () {
@@ -72,6 +72,6 @@ export 'src/widgets/ios26/ios26_switch.dart';
 export 'src/widgets/ios26/ios26_slider.dart';
 export 'src/widgets/ios26/ios26_segmented_control.dart';
 export 'src/widgets/ios26/ios26_alert_dialog.dart';
-export 'src/widgets/ios26/ios26_native_search_tab_bar.dart';
+export 'src/widgets/ios26/ios26_native_search_bar.dart';
 export 'src/widgets/ios26/ios26_native_tab_bar.dart';
 export 'src/widgets/ios26/ios26_scaffold_legacy.dart';

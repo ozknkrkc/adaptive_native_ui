@@ -1,4 +1,4 @@
-# Tests for Adaptive Platform UI
+# Tests for Adaptive Native UI
 
 This directory contains comprehensive tests for all adaptive widgets in the package.
 
@@ -124,7 +124,7 @@ Each test file follows this structure:
 ```dart
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 
 void main() {
   group('WidgetName', () {
@@ -170,7 +170,7 @@ Example:
 ```dart
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 
 void main() {
   group('AdaptiveNewWidget', () {
@@ -214,8 +214,8 @@ void main() {
 
 ## Continuous Integration
 
-[![CI](https://github.com/berkaycatak/adaptive_platform_ui/workflows/CI/badge.svg)](https://github.com/berkaycatak/adaptive_platform_ui/actions)
-[![codecov](https://codecov.io/gh/berkaycatak/adaptive_platform_ui/branch/main/graph/badge.svg)](https://codecov.io/gh/berkaycatak/adaptive_platform_ui)
+[![CI](https://github.com/ozkankarakoc/adaptive_native_ui/workflows/CI/badge.svg)](https://github.com/ozkankarakoc/adaptive_native_ui/actions)
+[![codecov](https://codecov.io/gh/ozkankarakoc/adaptive_native_ui/branch/main/graph/badge.svg)](https://codecov.io/gh/ozkankarakoc/adaptive_native_ui)
 
 All tests are automatically run on every push and pull request via GitHub Actions.
 

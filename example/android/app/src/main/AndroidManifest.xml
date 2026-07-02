@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="adaptive_platform_ui_example"
+        android:label="adaptive_native_ui_example"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

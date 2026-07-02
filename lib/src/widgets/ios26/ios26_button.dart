@@ -168,7 +168,7 @@ class _IOS26ButtonState extends State<IOS26Button> {
   void initState() {
     super.initState();
     _id = _nextId++;
-    _channel = MethodChannel('adaptive_platform_ui/ios26_button_$_id');
+    _channel = MethodChannel('adaptive_native_ui/ios26_button_$_id');
     _channel.setMethodCallHandler(_handleMethod);
   }
 
@@ -331,7 +331,7 @@ class _IOS26ButtonState extends State<IOS26Button> {
     // Only use native implementation on iOS
     if (!kIsWeb && Platform.isIOS) {
       final platformView = UiKitView(
-        viewType: 'adaptive_platform_ui/ios26_button',
+        viewType: 'adaptive_native_ui/ios26_button',
         creationParams: _buildCreationParams(),
         creationParamsCodec: const StandardMessageCodec(),
       );

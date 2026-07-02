@@ -1,9 +1,9 @@
-package com.berkaycatak.adaptive_platform_ui
+package com.ozkankarakoc.adaptive_native_ui
 
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 
-/** AdaptivePlatformUiPlugin */
-class AdaptivePlatformUiPlugin: FlutterPlugin {
+/** AdaptiveNativeUiPlugin */
+class AdaptiveNativeUiPlugin: FlutterPlugin {
   override fun onAttachedToEngine(flutterPluginBinding: FlutterPlugin.FlutterPluginBinding) {
     // Android uses Material Design widgets directly in Dart
     // No platform views needed for Android

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 
 class TabViewDemoPage extends StatelessWidget {
   const TabViewDemoPage({super.key});

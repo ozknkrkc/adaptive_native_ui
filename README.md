@@ -1,24 +1,24 @@
-# Adaptive Platform UI
+# Adaptive Native UI
 
-[![CI](https://github.com/berkaycatak/adaptive_platform_ui/workflows/CI/badge.svg)](https://github.com/berkaycatak/adaptive_platform_ui/actions)
-[![Release](https://github.com/berkaycatak/adaptive_platform_ui/workflows/Release/badge.svg)](https://github.com/berkaycatak/adaptive_platform_ui/releases)
+[![CI](https://github.com/ozkankarakoc/adaptive_native_ui/workflows/CI/badge.svg)](https://github.com/ozkankarakoc/adaptive_native_ui/actions)
+[![Release](https://github.com/ozkankarakoc/adaptive_native_ui/workflows/Release/badge.svg)](https://github.com/ozkankarakoc/adaptive_native_ui/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Flutter](https://img.shields.io/badge/Flutter-%3E%3D3.0.0-blue.svg)](https://flutter.dev)
 
 A Flutter package that provides adaptive platform-specific widgets with native iOS 26+ designs, traditional Cupertino widgets for older iOS versions, and Material Design for Android.
 
-  <img src="https://github.com/berkaycatak/adaptive_platform_ui/blob/main/img/highlight-img.png?raw=true" alt="iOS 26 Native Toolbar">
+  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/blob/main/img/highlight-img.png?raw=true" alt="iOS 26 Native Toolbar">
 
 ## iOS 26+ Native Toolbar & Tab Bar
 
 <p align="center">
-  <img src="https://github.com/berkaycatak/adaptive_platform_ui/raw/main/img/appbar.gif" alt="iOS 26 Native Toolbar" width="300"/>
-  <img src="https://github.com/berkaycatak/adaptive_platform_ui/raw/main/img/bottombar.gif" alt="iOS 26 Native Tab Bar" width="300"/>
+  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/appbar.gif" alt="iOS 26 Native Toolbar" width="300"/>
+  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/bottombar.gif" alt="iOS 26 Native Tab Bar" width="300"/>
 </p>
 
-  <img src="https://github.com/berkaycatak/adaptive_platform_ui/blob/main/img/bottom_nav2_p.png?raw=true" alt="iOS 26 Native Tab Bar">
+  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/blob/main/img/bottom_nav2_p.png?raw=true" alt="iOS 26 Native Tab Bar">
 
-  <img src="https://github.com/berkaycatak/adaptive_platform_ui/blob/main/img/toolbar2_p.png?raw=true" alt="iOS 26 Native Tab Bar">
+  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/blob/main/img/toolbar2_p.png?raw=true" alt="iOS 26 Native Tab Bar">
 
 ![native_search](https://github.com/user-attachments/assets/da33cb62-94d7-47da-8f0c-327bbd6ee04e)
 
@@ -80,7 +80,7 @@ Without these delegates, date/time pickers and other widgets will show English t
 
 ### AdaptiveScaffold with AdaptiveAppBar
 
-<img src="https://github.com/berkaycatak/adaptive_platform_ui/blob/main/img/toolbar_p.png?raw=true" alt="iOS 26 Native Toolbar">
+<img src="https://github.com/ozkankarakoc/adaptive_native_ui/blob/main/img/toolbar_p.png?raw=true" alt="iOS 26 Native Toolbar">
 
 **Basic Usage:**
 ```dart
@@ -155,13 +155,13 @@ AdaptiveScaffold(
 
 Adaptive Bottom Navigation Bar (Destinations):
 <p align="center">
-  <img src="https://raw.githubusercontent.com/berkaycatak/adaptive_platform_ui/refs/heads/main/img/bottom_nav_p.png" alt="Native Toolbar"/>
+  <img src="https://raw.githubusercontent.com/ozkankarakoc/adaptive_native_ui/refs/heads/main/img/bottom_nav_p.png" alt="Native Toolbar"/>
 </p>
 
 
 ### AdaptiveButton
 
-<img src="https://raw.githubusercontent.com/berkaycatak/adaptive_platform_ui/refs/heads/main/img/buttons_p.png" alt="iOS 26 Native Toolbar">
+<img src="https://raw.githubusercontent.com/ozkankarakoc/adaptive_native_ui/refs/heads/main/img/buttons_p.png" alt="iOS 26 Native Toolbar">
 
 
 ```dart
@@ -190,7 +190,7 @@ AdaptiveButton.icon(
 ```
 
 ### AdaptiveAlertDialog
-<img src="https://raw.githubusercontent.com/berkaycatak/adaptive_platform_ui/refs/heads/main/img/alert_p.png" alt="iOS 26 Native Toolbar">
+<img src="https://raw.githubusercontent.com/ozkankarakoc/adaptive_native_ui/refs/heads/main/img/alert_p.png" alt="iOS 26 Native Toolbar">
 
 
 ```dart
@@ -288,7 +288,7 @@ AdaptiveContextMenu(
 ### AdaptivePopupMenuButton
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/berkaycatak/adaptive_platform_ui/refs/heads/main/img/popup_p.png" alt="iOS 26 Native Popup">
+<img src="https://raw.githubusercontent.com/ozkankarakoc/adaptive_native_ui/refs/heads/main/img/popup_p.png" alt="iOS 26 Native Popup">
 </p>
 
 ```dart
@@ -356,7 +356,7 @@ AdaptivePopupMenuButton.widget<String>(
 ### AdaptiveSegmentedControl
 
 <p align="center">
-  <img src="https://github.com/berkaycatak/adaptive_platform_ui/raw/main/img/segmented_control.gif" alt="Segmented Control" width="300"/>
+  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/segmented_control.gif" alt="Segmented Control" width="300"/>
 </p>
 
 ```dart
@@ -385,7 +385,7 @@ AdaptiveSegmentedControl(
 ### AdaptiveSwitch
 
 <p align="center">
-  <img src="https://github.com/berkaycatak/adaptive_platform_ui/raw/main/img/switch.gif" alt="Adaptive Switch" width="300"/>
+  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/switch.gif" alt="Adaptive Switch" width="300"/>
 </p>
 
 ```dart
@@ -400,7 +400,7 @@ AdaptiveSwitch(
 ### AdaptiveSlider
 
 <p align="center">
-  <img src="https://github.com/berkaycatak/adaptive_platform_ui/raw/main/img/slider.gif" alt="Adaptive Slider" width="300"/>
+  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/slider.gif" alt="Adaptive Slider" width="300"/>
 </p>
 
 ```dart
@@ -966,7 +966,7 @@ AdaptiveButton(
 Use the `PlatformInfo` utility class to check platform and iOS version:
 
 ```dart
-import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 
 // Check platform
 if (PlatformInfo.isIOS) {
@@ -1004,7 +1004,7 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  adaptive_platform_ui: ^0.1.0
+  adaptive_native_ui: ^0.1.0
 ```
 
 Then run:
@@ -1020,7 +1020,7 @@ flutter pub get
 Use `AdaptiveApp` to automatically configure your app for each platform:
 
 ```dart
-import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 
 void main() {
   runApp(const MyApp());
@@ -1119,91 +1119,50 @@ The example app includes:
 - Style and size comparisons
 - Dark mode support
 
-### IOS26NativeSearchTabBar (EXPERIMENTAL) (Do not confuse it with a different widget, AdaptiveBottomNavigationBar.)
+### IOS26NativeSearchBar
 
-⚠️ **WARNING: This is a highly experimental feature with significant limitations. Only use for prototyping and demos.**
+Native iOS search field rendered with `UISearchBar`. On iOS 26+ it gets the system Liquid Glass design; on older iOS versions it falls back to the classic look, and on other platforms a `CupertinoSearchTextField` is used.
 
-Native iOS 26+ search tab bar with UITabBarController that transforms the tab bar into a search bar when the search tab is selected.
+The widget is embedded in the Flutter view hierarchy as a regular platform view — it never replaces the root view controller, so Flutter navigation, state management, and hot reload all keep working normally.
 
 ```dart
-import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:adaptive_native_ui/adaptive_native_ui.dart';
 
-// Enable native search tab bar
-await IOS26NativeSearchTabBar.enable(
-  tabs: [
-    const NativeTabConfig(
-      title: 'Home',
-      sfSymbol: 'house.fill',
-    ),
-    const NativeTabConfig(
-      title: 'Search',
-      sfSymbol: 'magnifyingglass',
-      isSearchTab: true, // This tab transforms into search
-    ),
-    const NativeTabConfig(
-      title: 'Profile',
-      sfSymbol: 'person.fill',
-    ),
-  ],
-  selectedIndex: 0,
-  onTabSelected: (index) {
-    print('Tab selected: $index');
-  },
-  onSearchQueryChanged: (query) {
-    print('Search query: $query');
-  },
-  onSearchSubmitted: (query) {
-    print('Search submitted: $query');
-  },
-  onSearchCancelled: () {
-    print('Search cancelled');
-  },
+final controller = IOS26NativeSearchBarController();
+
+IOS26NativeSearchBar(
+  placeholder: 'Search widgets',
+  controller: controller,
+  onQueryChanged: (query) => print('Query: $query'),
+  onSubmitted: (query) => print('Submitted: $query'),
+  onCancelled: () => print('Cancelled'),
+  onFocusChanged: (focused) => print('Focused: $focused'),
 );
 
-// Disable when done
-await IOS26NativeSearchTabBar.disable();
-
-// Programmatically show search
-await IOS26NativeSearchTabBar.showSearch();
+// Programmatic control
+await controller.setText('flutter');
+await controller.focus();
+await controller.clear();
+await controller.unfocus();
 ```
 
-**Features:**
-- ✨ Native UITabBarController integration
-- 🔍 Search tab transforms into UISearchController
-- 💎 iOS 26+ Liquid Glass effects
-- 🎯 Method channel communication
-- 📱 Native animations and gestures
+**For a search tab in your navigation bar**, mark a destination with `isSearch: true` — the native iOS 26 tab bar shows the system search tab, and you show a page containing `IOS26NativeSearchBar` when it is selected:
 
-**Known Issues & Limitations:**
+```dart
+AdaptiveScaffold(
+  destinations: const [
+    AdaptiveNavigationDestination(icon: 'house.fill', label: 'Home'),
+    AdaptiveNavigationDestination(
+      icon: 'magnifyingglass',
+      label: 'Search',
+      isSearch: true, // Native search tab on iOS 26+
+    ),
+  ],
+  // ...
+);
+```
 
-This feature replaces Flutter's root view controller with a native UITabBarController, which creates fundamental architectural conflicts:
-
-1. **Widget Lifecycle**: `initState`, `dispose`, and other lifecycle methods may not work correctly
-2. **Navigation Stack**: `Navigator.pop()` and related methods become unreliable
-3. **State Management**: Provider, Riverpod, Bloc, etc. may lose state or behave unpredictably
-4. **Hot Reload**: Does not work properly - requires full app restart
-5. **Memory Leaks**: Potential memory management issues between Flutter and UIKit
-6. **Gesture Conflicts**: Native and Flutter gestures may interfere with each other
-7. **Frame Synchronization**: Potential visual stuttering during transitions
-
-**Why These Issues Occur:**
-
-The feature attempts to merge two incompatible architectural philosophies:
-- **Flutter**: Single-threaded, declarative, expects to own entire screen
-- **UIKit**: Multi-threaded, imperative, view controller-based
-
-When UITabBarController becomes root, Flutter engine still believes it owns the screen, creating a parent-child relationship neither framework was designed to handle.
-
-**Recommendation:**
-- ✅ Use for prototyping and concept validation
-- ✅ Use for demos and presentations
-- ❌ Do NOT use in production apps
-- ❌ Do NOT rely on Flutter navigation when active
-- ❌ Do NOT expect hot reload to work
-
-For production apps, use Flutter's built-in `TabBar` or implement search within the existing navigation structure.
-
-See the example app's Native Search Tab demo page for detailed technical explanation.
+> **Migrating from `IOS26NativeSearchTabBar`?** The experimental static API that replaced the root view controller was removed in 1.0.0 because it broke Flutter navigation, state management, and hot reload. Use `AdaptiveNavigationDestination(isSearch: true)` for the search tab plus `IOS26NativeSearchBar` for the search field, as shown above.
 
 ---
 
@@ -1237,7 +1196,7 @@ Currently available adaptive widgets:
 - ✅ **AdaptiveFormSection** - Grouped form sections with headers and footers
 - ✅ **AdaptiveExpansionTile** - Modern expandable/collapsible content
 - ✅ **AdaptiveTabBarView** - Horizontal swipeable tab bar view
-- ⚠️ **IOS26NativeSearchTabBar** - EXPERIMENTAL native search tab bar (iOS 26+ only)
+- ✅ **IOS26NativeSearchBar** - Native UISearchBar with Liquid Glass design on iOS 26+
 
 ## Design Philosophy
 
@@ -1270,6 +1229,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Acknowledgments
 
+- This package is a fork of [adaptive_platform_ui](https://github.com/berkaycatak/adaptive_platform_ui) by [Berkay Çatak](https://github.com/berkaycatak) — huge thanks for the original work
 - Inspired by cupertino_native
 - Design guidelines from Apple's Human Interface Guidelines
 - Material Design guidelines from Google
@@ -1278,16 +1238,18 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Thanks to all contributors who helped improve this package!
 
-<a href="https://github.com/berkaycatak/adaptive_platform_ui/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=berkaycatak/adaptive_platform_ui" />
+<a href="https://github.com/ozkankarakoc/adaptive_native_ui/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=ozkankarakoc/adaptive_native_ui" />
 </a>
 
 ## Author
 
-Berkay Çatak
+Özkan Karakoç (fork maintainer)
+
+Original package by [Berkay Çatak](https://github.com/berkaycatak)
 
 ## Support
 
-- 💬 **[Discussions](https://github.com/berkaycatak/adaptive_platform_ui/discussions)** - Ask questions, share ideas, and showcase your projects
-- 🐛 **[Issues](https://github.com/berkaycatak/adaptive_platform_ui/issues)** - Report bugs and request features
+- 💬 **[Discussions](https://github.com/ozkankarakoc/adaptive_native_ui/discussions)** - Ask questions, share ideas, and showcase your projects
+- 🐛 **[Issues](https://github.com/ozkankarakoc/adaptive_native_ui/issues)** - Report bugs and request features
 - 📖 **[Contributing Guide](.github/CONTRIBUTING.md)** - Learn how to contribute

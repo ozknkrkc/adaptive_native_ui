@@ -4,12 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-A Flutter plugin (`adaptive_platform_ui`) that renders platform-adaptive widgets:
+A Flutter plugin (`adaptive_native_ui`) that renders platform-adaptive widgets:
 - **iOS 26+**: Native UIKit components with Liquid Glass design via platform views
 - **iOS 18 and below**: Flutter Cupertino widgets
 - **Android**: Flutter Material Design 3 widgets
 
-The iOS native code lives under `ios/Classes/` (Swift). The Dart plugin code lives under `lib/`.
+The iOS native code lives under `ios/adaptive_native_ui/Sources/adaptive_native_ui/` (Swift). The Dart plugin code lives under `lib/`.
 
 ## Build & Development Commands
 
@@ -59,15 +59,15 @@ else (Android)                 → MaterialWidget
 
 Each native component has three parts:
 
-1. **Dart side** (`lib/src/widgets/ios26/ios26_*.dart`): Creates a `UiKitView` with `viewType: 'adaptive_platform_ui/ios26_{component}'`, passes configuration as `creationParams`, and sets up a `MethodChannel` with pattern `adaptive_platform_ui/{component}_{instanceId}` for callbacks.
+1. **Dart side** (`lib/src/widgets/ios26/ios26_*.dart`): Creates a `UiKitView` with `viewType: 'adaptive_native_ui/ios26_{component}'`, passes configuration as `creationParams`, and sets up a `MethodChannel` with pattern `adaptive_native_ui/{component}_{instanceId}` for callbacks.
 
-2. **Swift factory** (`ios/Classes/iOS26*View.swift`): Implements `FlutterPlatformViewFactory`, registered in `AdaptivePlatformUiPlugin.swift`.
+2. **Swift factory** (`ios/adaptive_native_ui/Sources/adaptive_native_ui/iOS26*View.swift`): Implements `FlutterPlatformViewFactory`, registered in `AdaptiveNativeUiPlugin.swift`.
 
 3. **Swift view** (same file): Implements `FlutterPlatformView`, creates native UIKit components, handles method channel calls back to Dart.
 
 ### Plugin Registration
 
-`ios/Classes/AdaptivePlatformUiPlugin.swift` registers all platform view factories. Android plugin (`android/`) is a no-op stub since Material widgets are pure Dart.
+`ios/adaptive_native_ui/Sources/adaptive_native_ui/AdaptiveNativeUiPlugin.swift` registers all platform view factories. Android plugin (`android/`) is a no-op stub since Material widgets are pure Dart.
 
 ### Key Widget Hierarchy
 
@@ -75,14 +75,18 @@ Each native component has three parts:
 
 ### iOS 26+ Native Components (Swift)
 
-Located in `ios/Classes/`:
+Located in `ios/adaptive_native_ui/Sources/adaptive_native_ui/`:
 - Button, Switch, Slider, SegmentedControl (input controls)
 - ToolbarPlatformView (UINavigationBar with Liquid Glass)
-- TabBarPlatformView (UITabBar with badges)
+- TabBarPlatformView (UITabBar with badges and native search tab support)
+- SearchBarPlatformView (UISearchBar embedded as a platform view)
 - AlertDialogView, PopupMenuButtonView (dialogs)
 - BlurViewPlatformView (Liquid Glass blur effect)
-- ScaffoldManager, NativeTabBarManager (layout coordination)
-- SearchTabBarController (**experimental** - replaces Flutter root view controller, not production-ready)
+- ScaffoldManager (layout coordination)
+
+All native components are embedded platform views. Never replace the app's root
+view controller from plugin code — the removed experimental SearchTabBarController
+did that and broke Flutter navigation, lifecycle, and hot reload.
 
 ## Conventions
 

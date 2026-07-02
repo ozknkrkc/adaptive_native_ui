@@ -106,8 +106,12 @@ class AdaptivePopupMenuButton<T> {
     // iOS <26 (iOS 18 and below) - Use GestureDetector with action sheet
     return Builder(
       builder: (context) => GestureDetector(
-        onTap: triggerOnLongPress ? onTap : () => _showMenu<T>(context, null, items, onSelected),
-        onLongPress: triggerOnLongPress ? () => _showMenu<T>(context, null, items, onSelected) : null,
+        onTap: triggerOnLongPress
+            ? onTap
+            : () => _showMenu<T>(context, null, items, onSelected),
+        onLongPress: triggerOnLongPress
+            ? () => _showMenu<T>(context, null, items, onSelected)
+            : null,
         child: child,
       ),
     );
@@ -181,7 +185,8 @@ class AdaptivePopupMenuButton<T> {
               if (items[i] is AdaptivePopupMenuItem<T>)
                 CupertinoActionSheetAction(
                   onPressed: () => Navigator.of(ctx).pop(i),
-                  isDestructiveAction: (items[i] as AdaptivePopupMenuItem<T>).isDestructive,
+                  isDestructiveAction:
+                      (items[i] as AdaptivePopupMenuItem<T>).isDestructive,
                   child: Text((items[i] as AdaptivePopupMenuItem<T>).label),
                 )
               else

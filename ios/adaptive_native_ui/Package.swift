@@ -4,17 +4,17 @@
 import PackageDescription
 
 let package = Package(
-    name: "adaptive_platform_ui",
+    name: "adaptive_native_ui",
     platforms: [
         .iOS("13.0")
     ],
     products: [
-        .library(name: "adaptive-platform-ui", targets: ["adaptive_platform_ui"])
+        .library(name: "adaptive-native-ui", targets: ["adaptive_native_ui"])
     ],
     dependencies: [],
     targets: [
         .target(
-            name: "adaptive_platform_ui",
+            name: "adaptive_native_ui",
             dependencies: []
         )
     ]

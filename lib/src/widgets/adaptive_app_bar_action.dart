@@ -95,8 +95,8 @@ class AdaptiveAppBarAction {
   /// Convert action to map for native platform channel (iOS 26+ only)
   Map<String, dynamic> toNativeMap() {
     return {
-      if (iosSymbol != null) 'icon': iosSymbol!,
-      if (title != null) 'title': title!,
+      'icon': ?iosSymbol,
+      'title': ?title,
       'spacerAfter': spacerAfter.index, // 0=none, 1=fixed, 2=flexible
       if (prominent) 'prominent': true,
       if (tintColor != null) 'tint': tintColor!.toARGB32(),

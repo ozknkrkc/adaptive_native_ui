@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.0]
+
+First stable release of `adaptive_native_ui`, a fork of [`adaptive_platform_ui`](https://github.com/berkaycatak/adaptive_platform_ui) by Berkay Çatak, rebranded and hardened for production use.
+
+* **BREAKING**: Removed the experimental `IOS26NativeSearchTabBar` static API and its `NativeTabConfig` class. The feature replaced the app's root view controller with a native `UITabBarController`, which broke Flutter navigation, widget lifecycle, state management, and hot reload — the reason the package carried "do not use in production" warnings. Migration: use `AdaptiveNavigationDestination(isSearch: true)` for a native search tab, and the new `IOS26NativeSearchBar` widget for the search field.
+* **NEW**: `IOS26NativeSearchBar` — a native `UISearchBar` embedded as a regular platform view (Liquid Glass on iOS 26+). Emits `onQueryChanged`, `onSubmitted`, `onCancelled`, and `onFocusChanged`; supports programmatic control via `IOS26NativeSearchBarController` (`setText`, `clear`, `focus`, `unfocus`). Falls back to `CupertinoSearchTextField` on non-iOS platforms. Because it never touches the root view controller, Flutter navigation, state management, and hot reload keep working normally.
+* **BREAKING**: Package renamed from `adaptive_platform_ui` to `adaptive_native_ui`; the iOS/Android plugin classes, method channels, and platform view types were renamed accordingly. Update your imports to `package:adaptive_native_ui/adaptive_native_ui.dart`.
+* **IMPROVEMENT**: Removed the app-level `native_tab_bar` method channel and root-view-controller manipulation from the iOS plugin entirely; all native components are now embedded platform views.
+* **IMPROVEMENT**: Updated to `flutter_lints` 6.0 and modernized Dart code (null-aware collection elements, wildcard parameters).
+
 ## [0.1.109]
 * **NEW**: `triggerOnLongPress` and `onTap` on popup menu buttons — tap fires `onTap`, long-press opens the menu (@yuriylybimov)
 * **NEW**: `isDestructive` on `AdaptivePopupMenuItem` — renders destructive (red) styling on Material, iOS <26, and iOS 26+ native menus (@yuriylybimov)
