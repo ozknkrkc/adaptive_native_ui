@@ -1,9 +1,9 @@
 name: adaptive_native_ui
 description: "Adaptive platform-specific widgets for Flutter. Auto renders native iOS 26+ liquid glass designs, traditional Cupertino widgets for older iOS versions, Material Design for Android."
 version: 1.0.0
-homepage: https://github.com/ozkankarakoc/adaptive_native_ui
-repository: https://github.com/ozkankarakoc/adaptive_native_ui
-issue_tracker: https://github.com/ozkankarakoc/adaptive_native_ui/issues
+homepage: https://github.com/ozknkrkc/adaptive_native_ui
+repository: https://github.com/ozknkrkc/adaptive_native_ui
+issue_tracker: https://github.com/ozknkrkc/adaptive_native_ui/issues
 topics:
   - adaptive
   - ios

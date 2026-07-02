@@ -10,7 +10,7 @@ Pod::Spec.new do |s|
 A Flutter package that provides adaptive platform-specific widgets with native iOS 26+ designs,
 traditional Cupertino widgets for older iOS versions, and Material Design for Android.
                        DESC
-  s.homepage         = 'https://github.com/ozkankarakoc/adaptive_native_ui'
+  s.homepage         = 'https://github.com/ozknkrkc/adaptive_native_ui'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Ozkan Karakoc' => 'dorukbtyazilim@gmail.com' }
   s.source           = { :path => '.' }

@@ -1,24 +1,24 @@
 # Adaptive Native UI
 
-[![CI](https://github.com/ozkankarakoc/adaptive_native_ui/workflows/CI/badge.svg)](https://github.com/ozkankarakoc/adaptive_native_ui/actions)
-[![Release](https://github.com/ozkankarakoc/adaptive_native_ui/workflows/Release/badge.svg)](https://github.com/ozkankarakoc/adaptive_native_ui/releases)
+[![CI](https://github.com/ozknkrkc/adaptive_native_ui/workflows/CI/badge.svg)](https://github.com/ozknkrkc/adaptive_native_ui/actions)
+[![Release](https://github.com/ozknkrkc/adaptive_native_ui/workflows/Release/badge.svg)](https://github.com/ozknkrkc/adaptive_native_ui/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Flutter](https://img.shields.io/badge/Flutter-%3E%3D3.0.0-blue.svg)](https://flutter.dev)
 
 A Flutter package that provides adaptive platform-specific widgets with native iOS 26+ designs, traditional Cupertino widgets for older iOS versions, and Material Design for Android.
 
-  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/blob/main/img/highlight-img.png?raw=true" alt="iOS 26 Native Toolbar">
+  <img src="https://github.com/ozknkrkc/adaptive_native_ui/blob/main/img/highlight-img.png?raw=true" alt="iOS 26 Native Toolbar">
 
 ## iOS 26+ Native Toolbar & Tab Bar
 
 <p align="center">
-  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/appbar.gif" alt="iOS 26 Native Toolbar" width="300"/>
-  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/bottombar.gif" alt="iOS 26 Native Tab Bar" width="300"/>
+  <img src="https://github.com/ozknkrkc/adaptive_native_ui/raw/main/img/appbar.gif" alt="iOS 26 Native Toolbar" width="300"/>
+  <img src="https://github.com/ozknkrkc/adaptive_native_ui/raw/main/img/bottombar.gif" alt="iOS 26 Native Tab Bar" width="300"/>
 </p>
 
-  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/blob/main/img/bottom_nav2_p.png?raw=true" alt="iOS 26 Native Tab Bar">
+  <img src="https://github.com/ozknkrkc/adaptive_native_ui/blob/main/img/bottom_nav2_p.png?raw=true" alt="iOS 26 Native Tab Bar">
 
-  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/blob/main/img/toolbar2_p.png?raw=true" alt="iOS 26 Native Tab Bar">
+  <img src="https://github.com/ozknkrkc/adaptive_native_ui/blob/main/img/toolbar2_p.png?raw=true" alt="iOS 26 Native Tab Bar">
 
 ![native_search](https://github.com/user-attachments/assets/da33cb62-94d7-47da-8f0c-327bbd6ee04e)
 
@@ -80,7 +80,7 @@ Without these delegates, date/time pickers and other widgets will show English t
 
 ### AdaptiveScaffold with AdaptiveAppBar
 
-<img src="https://github.com/ozkankarakoc/adaptive_native_ui/blob/main/img/toolbar_p.png?raw=true" alt="iOS 26 Native Toolbar">
+<img src="https://github.com/ozknkrkc/adaptive_native_ui/blob/main/img/toolbar_p.png?raw=true" alt="iOS 26 Native Toolbar">
 
 **Basic Usage:**
 ```dart
@@ -155,13 +155,13 @@ AdaptiveScaffold(
 
 Adaptive Bottom Navigation Bar (Destinations):
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ozkankarakoc/adaptive_native_ui/refs/heads/main/img/bottom_nav_p.png" alt="Native Toolbar"/>
+  <img src="https://raw.githubusercontent.com/ozknkrkc/adaptive_native_ui/refs/heads/main/img/bottom_nav_p.png" alt="Native Toolbar"/>
 </p>
 
 
 ### AdaptiveButton
 
-<img src="https://raw.githubusercontent.com/ozkankarakoc/adaptive_native_ui/refs/heads/main/img/buttons_p.png" alt="iOS 26 Native Toolbar">
+<img src="https://raw.githubusercontent.com/ozknkrkc/adaptive_native_ui/refs/heads/main/img/buttons_p.png" alt="iOS 26 Native Toolbar">
 
 
 ```dart
@@ -190,7 +190,7 @@ AdaptiveButton.icon(
 ```
 
 ### AdaptiveAlertDialog
-<img src="https://raw.githubusercontent.com/ozkankarakoc/adaptive_native_ui/refs/heads/main/img/alert_p.png" alt="iOS 26 Native Toolbar">
+<img src="https://raw.githubusercontent.com/ozknkrkc/adaptive_native_ui/refs/heads/main/img/alert_p.png" alt="iOS 26 Native Toolbar">
 
 
 ```dart
@@ -288,7 +288,7 @@ AdaptiveContextMenu(
 ### AdaptivePopupMenuButton
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/ozkankarakoc/adaptive_native_ui/refs/heads/main/img/popup_p.png" alt="iOS 26 Native Popup">
+<img src="https://raw.githubusercontent.com/ozknkrkc/adaptive_native_ui/refs/heads/main/img/popup_p.png" alt="iOS 26 Native Popup">
 </p>
 
 ```dart
@@ -356,7 +356,7 @@ AdaptivePopupMenuButton.widget<String>(
 ### AdaptiveSegmentedControl
 
 <p align="center">
-  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/segmented_control.gif" alt="Segmented Control" width="300"/>
+  <img src="https://github.com/ozknkrkc/adaptive_native_ui/raw/main/img/segmented_control.gif" alt="Segmented Control" width="300"/>
 </p>
 
 ```dart
@@ -385,7 +385,7 @@ AdaptiveSegmentedControl(
 ### AdaptiveSwitch
 
 <p align="center">
-  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/switch.gif" alt="Adaptive Switch" width="300"/>
+  <img src="https://github.com/ozknkrkc/adaptive_native_ui/raw/main/img/switch.gif" alt="Adaptive Switch" width="300"/>
 </p>
 
 ```dart
@@ -400,7 +400,7 @@ AdaptiveSwitch(
 ### AdaptiveSlider
 
 <p align="center">
-  <img src="https://github.com/ozkankarakoc/adaptive_native_ui/raw/main/img/slider.gif" alt="Adaptive Slider" width="300"/>
+  <img src="https://github.com/ozknkrkc/adaptive_native_ui/raw/main/img/slider.gif" alt="Adaptive Slider" width="300"/>
 </p>
 
 ```dart
@@ -1238,8 +1238,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Thanks to all contributors who helped improve this package!
 
-<a href="https://github.com/ozkankarakoc/adaptive_native_ui/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=ozkankarakoc/adaptive_native_ui" />
+<a href="https://github.com/ozknkrkc/adaptive_native_ui/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=ozknkrkc/adaptive_native_ui" />
 </a>
 
 ## Author
@@ -1250,6 +1250,6 @@ Original package by [Berkay Çatak](https://github.com/berkaycatak)
 
 ## Support
 
-- 💬 **[Discussions](https://github.com/ozkankarakoc/adaptive_native_ui/discussions)** - Ask questions, share ideas, and showcase your projects
-- 🐛 **[Issues](https://github.com/ozkankarakoc/adaptive_native_ui/issues)** - Report bugs and request features
+- 💬 **[Discussions](https://github.com/ozknkrkc/adaptive_native_ui/discussions)** - Ask questions, share ideas, and showcase your projects
+- 🐛 **[Issues](https://github.com/ozknkrkc/adaptive_native_ui/issues)** - Report bugs and request features
 - 📖 **[Contributing Guide](.github/CONTRIBUTING.md)** - Learn how to contribute

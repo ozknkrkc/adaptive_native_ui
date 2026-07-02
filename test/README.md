@@ -214,8 +214,8 @@ void main() {
 
 ## Continuous Integration
 
-[![CI](https://github.com/ozkankarakoc/adaptive_native_ui/workflows/CI/badge.svg)](https://github.com/ozkankarakoc/adaptive_native_ui/actions)
-[![codecov](https://codecov.io/gh/ozkankarakoc/adaptive_native_ui/branch/main/graph/badge.svg)](https://codecov.io/gh/ozkankarakoc/adaptive_native_ui)
+[![CI](https://github.com/ozknkrkc/adaptive_native_ui/workflows/CI/badge.svg)](https://github.com/ozknkrkc/adaptive_native_ui/actions)
+[![codecov](https://codecov.io/gh/ozknkrkc/adaptive_native_ui/branch/main/graph/badge.svg)](https://codecov.io/gh/ozknkrkc/adaptive_native_ui)
 
 All tests are automatically run on every push and pull request via GitHub Actions.
 

@@ -90,7 +90,7 @@ class _InfoPageState extends State<InfoPage> {
             _buildInfoCard([
               _InfoRow('Package', 'adaptive_native_ui'),
               _InfoRow('Purpose', 'Adaptive Platform Widgets'),
-              _InfoRow('GitHub', 'github.com/ozkankarakoc/adaptive_native_ui'),
+              _InfoRow('GitHub', 'github.com/ozknkrkc/adaptive_native_ui'),
             ]),
             const SizedBox(height: 40),
           ],

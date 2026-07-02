@@ -365,7 +365,7 @@ If you're a maintainer creating a new release:
 
 ## Questions?
 
-- Open a [Discussion](https://github.com/ozkankarakoc/adaptive_native_ui/discussions) for questions
+- Open a [Discussion](https://github.com/ozknkrkc/adaptive_native_ui/discussions) for questions
 - Check existing issues and PRs for similar topics
 - Read the [README](../README.md) for documentation
 
